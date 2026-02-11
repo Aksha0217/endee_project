@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+google-generativeai
+sentence-transformers
+pypdf2
+python-docx
+python-multipart

@@ -1,0 +1,14 @@
+This is a sample document for testing the AI Document Intelligence system.
+
+The system uses Endee Vector Database for semantic search and Retrieval-Augmented Generation (RAG).
+
+Key features:
+- Document ingestion from PDF, DOCX, and TXT files
+- Text extraction and chunking
+- Embedding generation using Gemini
+- Vector storage and retrieval
+- AI-powered question answering
+
+The backend is built with FastAPI, and the frontend is a clean web interface with animations.
+
+This document contains information about machine learning, artificial intelligence, and vector databases.
